@@ -12,6 +12,6 @@ My personal projects start with a simple motivation: making things that help my 
 
 ## Featured project
 
-[Giber Media System](https://github.com/gibabad/giber-media-system) — A personal Android project for local camera monitoring and parent-controlled video playback, currently controlled from an iPhone browser. Documentation is available; source code and an APK are planned.
+[GIBER](https://github.com/gibabad/GIBER) — A personal Android project for local video playback and optional camera preview, controlled from an Android or iPhone browser. Version 1.0.0 source and documentation are available.
 
 As I publish projects, I'll share what each one does, why I built it, and how to use it.
